@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy>=2,<3
+psycopg2-binary
+pydantic>=2,<3
+python-dotenv
+cryptography
+bcrypt
+PyJWT
+email-validator
+pytest
+httpx
